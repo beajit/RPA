@@ -3,7 +3,7 @@ from fbchat.models import Message
 
 # facebook user credentials
 username = "19pgp279@iimraipur.ac.in"
-password = "ubeT3MD5qUijrev"#Use getpass to hide the password
+password = "" #Use getpass to hide the password
 
 #Getting a client
 client = Client(username, password)

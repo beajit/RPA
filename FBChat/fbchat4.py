@@ -1,7 +1,7 @@
 import fbchat 
 from getpass import getpass 
 
-client = fbchat.Client("19pgp279@iimraipur.ac.in", "ubeT3MD5qUijrev") 
+client = fbchat.Client("19pgp279@iimraipur.ac.in", "<Please put password>") 
 no_of_friends = int(raw_input("Number of friends: ")) 
 for i in xrange(no_of_friends): 
 	name = str(raw_input("Name: ")) 
